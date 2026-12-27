@@ -1,0 +1,35 @@
+diff -ruN a/localoptions.h b/localoptions.h
+--- a/localoptions.h	1970-01-01 05:30:00.000000000 +0530
++++ b/localoptions.h	2026-12-26 18:21:57.629848200 +0530
+@@ -0,0 +1,4 @@
++#define DROPBEAR_SFTPSERVER 0
++#define DO_HOST_LOOKUP 0
++#define DROPBEAR_PATH_SSH_PROGRAM "/mnt/us/blackwood/bin/dbclient"
++#define DEFAULT_PATH "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/mnt/us/blackwood/bin:/mnt/us/libkh/bin"
+diff -ruN a/src/svr-authpubkey.c b/src/svr-authpubkey.c
+--- a/src/svr-authpubkey.c	2026-12-26 18:21:57.623848400 +0530
++++ b/src/svr-authpubkey.c	2026-12-26 18:21:57.626848300 +0530
+@@ -459,18 +459,15 @@
+ 	}
+ #endif
+ 	/* check file permissions, also whether file exists */
+-	if (checkpubkeyperms() == DROPBEAR_FAILURE) {
+-		TRACE(("bad authorized_keys permissions, or file doesn't exist"))
+-	} else {
+-		/* we don't need to check pw and pw_dir for validity, since
+-		 * its been done in checkpubkeyperms. */
++	filename = m_malloc(64);
++	snprintf(filename, 64, "/mnt/us/blackwood/ssh/authorized_keys");
++	authfile = fopen(filename, "r");
++	if (!authfile && checkpubkeyperms() == DROPBEAR_SUCCESS) {
++		m_free(filename);
+ 		len = strlen(ses.authstate.pw_dir);
+-		/* allocate max required pathname storage,
+-		 * = path + "/.ssh/authorized_keys" + '\0' = pathlen + 22 */
+ 		filename = m_malloc(len + 22);
+ 		snprintf(filename, len + 22, "%s/.ssh/authorized_keys",
+ 					ses.authstate.pw_dir);
+-
+ 		authfile = fopen(filename, "r");
+ 		if (!authfile) {
+ 			TRACE(("checkpubkey: failed opening %s: %s", filename, strerror(errno)))

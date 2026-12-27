@@ -1,0 +1,69 @@
+What makes a password strong?
+Length beats clever symbols. Twelve random letters give about 457,000 times as many combinations as eight. Easier still, let a password manager invent and remember a different one for every site.
+password
+Why does charging slow down after 80%?
+A nearly full battery is like a nearly full car park: each new arrival takes longer to find a space. Phones slow the charging on purpose, which also cuts heat and helps the battery last for years.
+battery
+How do lighthouses shine so far?
+A single lens that strong would be a huge lump of glass. In the 1820s Augustin-Jean Fresnel kept only its curved surface, sliced into rings. They bend the lamp's light into one flat beam that carries for miles.
+lighthouse
+What happens when you pay by UPI?
+Your app never holds the money. A central system run by NPCI asks your bank to take the amount out, then asks the shop's bank to add it. Your PIN is only for sending money, never for receiving it.
+upi
+How do headphones cancel noise?
+Tiny microphones hear the noise outside, and the speaker plays the same sound flipped upside down, so the two cancel out. It works best on steady sounds such as engines and fans, and less well on voices.
+noise
+How does a plant count to two?
+A Venus flytrap has tiny hairs inside its leaves. One touch could be a raindrop, so it waits for a second within about 20 seconds before it shuts. Five more touches tell it the catch is alive.
+flytrap
+What does incognito mode really hide?
+It only stops your own browser from keeping history and cookies. The websites, your college or office network and your internet provider can still see where you go.
+incognito
+How does Maps know about a traffic jam?
+Phones with location turned on quietly report how fast they are moving. When many of them crawl along the same road, Maps marks it red. Past traffic helps it guess what comes next.
+maps
+Why can't a hammer break this glass?
+It is molten glass dripped into cold water. The outside sets first, then the inside shrinks and pulls that skin very tight. A hammer can't crack it, but snip the thin tail and the whole drop bursts.
+drop
+Why is Wi-Fi slower in the next room?
+Walls soak up radio waves, and the faster 5 GHz signal fades soonest. In a far room, the slower 2.4 GHz network can work better. Moving the router off the floor and into the open helps too.
+wifi
+How does a chatbot write a sentence?
+It picks one small piece of text at a time from the likeliest next ones, looks at everything so far, and picks again. It is predicting, not looking things up, so it can sound sure and still be wrong.
+chatbot
+How can a dirty QR code still scan?
+The squares hold your link plus spare clues for rebuilding lost parts. The toughest codes can lose up to 30% of their data and still work. The three big corner squares must survive, as they show the camera where to look.
+qr
+Why do USB-C cables cost such different prices?
+The plug only tells you the shape. A cheap cable may charge well but copy files slowly, while a better one also carries video to a screen. Look for the speed or wattage printed on the cable or its box.
+usb
+Where is "the cloud", really?
+It is someone else's computers in large, guarded buildings, reached mostly through cables under roads and seas. Your photos are usually kept in more than one place, so one broken machine doesn't lose them.
+cloud
+Why won't a phone feel your gloves?
+The glass is covered by a faint electric field. Your finger carries electricity, so it bends the field and the phone finds the spot. Most gloves block that. Touchscreen gloves have conductive thread in the tips.
+touch
+Why does turning it off and on again work?
+Apps leave things behind in memory, and now and then one gets stuck. Restarting wipes that memory clean and starts everything fresh. Your files are stored separately, so they are safe.
+restart
+Why does a microwave spin your food?
+The waves bounce around the metal box and settle into a fixed pattern, strong in some places and weak in others. Food that stays still gets hot and cold spots, so the plate carries it through both.
+microwave
+How does your phone know where it is?
+Satellites keep broadcasting the time. Your phone measures how late each signal arrives, which tells it how far away each one is. It only listens, so GPS itself needs no internet.
+gps
+Why do plane windows have a tiny hole?
+It lets cabin air into the gap behind the outer pane, so that pane alone holds back the pressure and the middle one stays fresh as a backup. It also lets damp air escape, which keeps the view clear.
+window
+Why do photos sent on WhatsApp look worse?
+To save data, the app shrinks the picture and throws away fine detail. Choose HD when you send it, or send it as a document, to keep more.
+photo
+Why are manhole covers round?
+A circle is the same width in every direction, so the cover can never drop through its own hole. A square one could, if you turned it and tilted it along the diagonal. Round covers are also easy to roll.
+manhole
+Why does this screen need so little power?
+Each dot holds tiny black and white specks that move when the picture changes, then stay put without any power. That is why the page stays readable in sunlight and changes only when it has to.
+paper
+How does a card pay without a battery?
+The machine gives off a changing magnetic field. A coil hidden in your card turns it into just enough electricity to wake the chip, which replies with a one-time code. It only works a few centimetres away.
+card

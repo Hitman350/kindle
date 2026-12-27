@@ -1,0 +1,50 @@
+# Private: keys, personal dates, device backups and dumps
+/ssh/
+/backup/
+/photos/
+/blackwood_*.txt
+/assets/dash/keys.conf
+/assets/dash/days.txt
+*.pem
+.env
+
+# Personal working notes
+/HANDOFF.md
+/WISHLIST.md
+
+# Compilers, built programs and third-party tools
+/toolchain/
+/build/
+/jailbreak/
+
+# Downloaded by the dashboard
+/assets/dash/feeds/
+/assets/dash/crests/
+
+# Design work that the programs don't need
+/mockups/
+/assets_raw/
+/assets/fonts-candidates/
+/assets/*.png
+
+# Research, except what the scripts read
+/research/*
+!/research/clock/
+/research/clock/*
+!/research/clock/3-fonts/
+/research/clock/3-fonts/*
+!/research/clock/3-fonts/archivo/
+!/research/clock/3-fonts/gloock/
+!/research/clock/3-fonts/righteous/
+!/research/clock/3-fonts/rokkitt/
+!/research/tech/
+/research/tech/*
+!/research/tech/qr.txt
+!/research/tech/moon_nasa_full_frame8580.jpg
+
+# Previews and leftovers
+*.pgm
+*.o
+*.log
+__pycache__/
+.DS_Store
